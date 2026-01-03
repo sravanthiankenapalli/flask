@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Flask Home</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>Welcome to Flask App 🚀</h1>
+    <p>This is the home page of your Flask application.</p>
+    <a href="{{ url_for('login') }}">Login</a>
+</div>
+
+</body>
+</html>
